@@ -1,0 +1,11 @@
+a = imread('to.jpg');
+isize = 128;
+b=rgb2gray(a);
+disp('image original read done');
+c=imresize(b,[isize isize]);
+d=reshape(c,1,[]);
+fid = fopen('i1.txt','wt');
+fprintf(fid,'%8d\n',d);
+disp('text file write done');
+disp(' ');
+fclose(fid);
